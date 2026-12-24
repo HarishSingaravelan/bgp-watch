@@ -1,0 +1,9 @@
+{
+  "name": "Cloudflare DNS",
+  "asn": 13335,
+  "roas": [
+    {"prefix": "1.1.1.0/24", "max_length": 24, "origins": [13335]},
+    {"prefix": "1.0.0.0/24", "max_length": 24, "origins": [13335]},
+    {"prefix": "2606:4700:4700::/48", "max_length": 48, "origins": [13335]}
+  ]
+}

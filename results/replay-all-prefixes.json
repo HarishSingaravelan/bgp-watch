@@ -1,0 +1,1944 @@
+{
+  "announcements_checked": 10404,
+  "incidents": [
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:530::/48",
+      "culprit_asn": 6424,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:00:13Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        47787,
+        6424,
+        6762,
+        17494,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "172.68.46.0/24",
+      "culprit_asn": 266201,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:00:49Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        47787,
+        6424,
+        6762,
+        266201,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "8.40.140.0/24",
+      "culprit_asn": 36236,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:01:29Z",
+      "ended": "2024-06-26T00:02:43Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        917,
+        36236,
+        3356,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "162.158.180.0/22",
+      "culprit_asn": 36236,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:01:29Z",
+      "ended": "2024-06-26T00:02:43Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        917,
+        36236,
+        3356,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "172.68.180.0/22",
+      "culprit_asn": 36236,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:01:29Z",
+      "ended": "2024-06-26T00:02:43Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        917,
+        36236,
+        3356,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "8.44.0.0/24",
+      "culprit_asn": 36236,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:01:30Z",
+      "ended": "2024-06-26T00:02:01Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        917,
+        36236,
+        3356,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "172.69.8.0/24",
+      "culprit_asn": 36236,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:01:30Z",
+      "ended": "2024-06-26T00:02:41Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        917,
+        36236,
+        6762,
+        12389,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "8.40.27.0/24",
+      "culprit_asn": 36236,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:01:30Z",
+      "ended": "2024-06-26T00:02:43Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        917,
+        36236,
+        3356,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "162.158.112.0/24",
+      "culprit_asn": 36236,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:01:30Z",
+      "ended": "2024-06-26T00:02:02Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        917,
+        36236,
+        3356,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:427::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:01:48Z",
+      "ended": "2024-06-26T00:04:13Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        61573,
+        6939,
+        49800,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:607::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:01:48Z",
+      "ended": "2024-06-26T00:04:12Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        61573,
+        6939,
+        12297,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:714::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:01:49Z",
+      "confirmed": "2024-06-26T00:08:24.357906Z",
+      "networks_seeing_it": 2,
+      "first_path": [
+        61573,
+        6939,
+        8926,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:548::/48",
+      "culprit_asn": 39216,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:01:49Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        61573,
+        1299,
+        6663,
+        39216,
+        208293,
+        203217,
+        203217,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:648::/48",
+      "culprit_asn": 6424,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:02:27Z",
+      "ended": "2024-06-26T00:05:49Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        47787,
+        6424,
+        1031,
+        268696,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:648::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:03:03Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        60503,
+        6939,
+        1031,
+        268696,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "162.158.231.0/24",
+      "culprit_asn": 15399,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:03:52.989218Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        23764,
+        15399,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:41::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:04:14.923823Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        262589,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:161::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:04:14.923823Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        262589,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:214::/48",
+      "culprit_asn": 55944,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:04:55.69643Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        55944,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:54::/48",
+      "culprit_asn": 8781,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:05:45.737358Z",
+      "confirmed": "2024-06-26T00:05:46.182103Z",
+      "networks_seeing_it": 4,
+      "first_path": [
+        398465,
+        3257,
+        8781,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:170::/48",
+      "culprit_asn": 5416,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:05:46.030522Z",
+      "confirmed": "2024-06-26T00:05:49.782352Z",
+      "networks_seeing_it": 3,
+      "first_path": [
+        398465,
+        3257,
+        8781,
+        5416,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:54::/48",
+      "culprit_asn": 8781,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:06:14.708346Z",
+      "confirmed": "2024-06-26T00:06:15.103708Z",
+      "networks_seeing_it": 4,
+      "first_path": [
+        398465,
+        3257,
+        8781,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:292::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:06:41.761572Z",
+      "confirmed": "2024-06-26T00:06:41.889692Z",
+      "networks_seeing_it": 2,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        45650,
+        141177,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:a313::/48",
+      "culprit_asn": 6424,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:06:42Z",
+      "ended": "2024-06-26T00:06:43Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        47787,
+        6424,
+        6762,
+        2914,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:a313::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": false,
+      "first_seen": "2024-06-26T00:06:43Z",
+      "confirmed": "2024-06-26T00:07:35Z",
+      "ended": "2024-06-26T00:11:38Z",
+      "networks_seeing_it": 2,
+      "first_path": [
+        28571,
+        1251,
+        1916,
+        6939,
+        2914,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:746::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:06:43.150453Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        141731,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:a310::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:06:43.624531Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        11039,
+        6939,
+        3257,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:a313::/48",
+      "culprit_asn": 28263,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": false,
+      "first_seen": "2024-06-26T00:06:44Z",
+      "ended": "2024-06-26T00:07:16Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        271253,
+        28263,
+        13786,
+        2914,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:a313::/48",
+      "culprit_asn": 13786,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:06:51Z",
+      "ended": "2024-06-26T00:07:26Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        263152,
+        264409,
+        13786,
+        2914,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:a313::/48",
+      "culprit_asn": 174,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:06:58.410202Z",
+      "ended": "2024-06-26T00:07:20.345284Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        398465,
+        1239,
+        174,
+        2914,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:776::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:07:02.691991Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        139901,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:611::/48",
+      "culprit_asn": 24550,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": false,
+      "first_seen": "2024-06-26T00:07:28.911452Z",
+      "confirmed": "2024-06-26T00:07:48.497399Z",
+      "networks_seeing_it": 4,
+      "first_path": [
+        2914,
+        15412,
+        152144,
+        141047,
+        141047,
+        24550,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "172.71.231.0/24",
+      "culprit_asn": 24550,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": false,
+      "first_seen": "2024-06-26T00:07:37.495356Z",
+      "confirmed": "2024-06-26T00:07:47.363306Z",
+      "networks_seeing_it": 9,
+      "first_path": [
+        16552,
+        2914,
+        15412,
+        152144,
+        141047,
+        141047,
+        24550,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "162.158.194.0/24",
+      "culprit_asn": 29357,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:07:39.677283Z",
+      "confirmed": "2024-06-26T00:07:39.854223Z",
+      "networks_seeing_it": 6,
+      "first_path": [
+        2914,
+        15412,
+        29357,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "172.69.170.0/24",
+      "culprit_asn": 6424,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:07:40Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        47787,
+        6424,
+        6762,
+        3356,
+        30844,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:212::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:08.042939Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        262206,
+        23243,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:212::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:08.042939Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        262206,
+        23243,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:57::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:579::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:578::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:578::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:59::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:677::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:765::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:283::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:766::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:374::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:269::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:677::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:202::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:374::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:283::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:269::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:202::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:59::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:57::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:679::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:221::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:453::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:453::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:670::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:579::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:670::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:679::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:09.055342Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:642::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:30.653606Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        22356,
+        61580,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:695::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:09:54.3975Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        4007,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:643::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:10:01.853162Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        8866,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:381::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:10:04.450962Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        53062,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:381::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:10:04.450962Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        53062,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:905::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:11:00.755383Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        11039,
+        6939,
+        4637,
+        18403,
+        18403,
+        18403,
+        18403,
+        131429,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:a503::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:11:24.404611Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        4637,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:738::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:11:42.34314Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        132799,
+        132799,
+        132799,
+        139922,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:613::/48",
+      "culprit_asn": 6424,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": false,
+      "first_seen": "2024-06-26T00:11:45Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        47787,
+        6424,
+        266445,
+        266445,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:613::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:11:45.174412Z",
+      "confirmed": "2024-06-26T00:11:45.631176Z",
+      "networks_seeing_it": 4,
+      "first_path": [
+        4181,
+        6939,
+        266445,
+        266445,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:347::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:12:18.673211Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        23752,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:463::/48",
+      "culprit_asn": 45543,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:13:30.264053Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        45543,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:648::/48",
+      "culprit_asn": 6424,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:13:50Z",
+      "ended": "2024-06-26T00:15:52Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        47787,
+        6424,
+        1031,
+        268696,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:237::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:14:03.640411Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        4637,
+        45489,
+        45356,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:237::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:14:03.640411Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        4637,
+        45489,
+        45356,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:261::/48",
+      "culprit_asn": 33771,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:14:06.956998Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        37662,
+        33771,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:342::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:14:16.701143Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        12735,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:592::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:14:50.340536Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        55821,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:a391::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:14:52.029722Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:a390::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:14:52.029722Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:384::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:14:58.224657Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        48237,
+        35819,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:676::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:16:11.06146Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        138754,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:595::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:16:11.06146Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        138754,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:561::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:16:14.121008Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        22356,
+        52468,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:285::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:16:43.6353Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        4637,
+        1221,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:469::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:16:43.6353Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        4637,
+        1221,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:285::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:16:43.6353Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        4637,
+        1221,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:469::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:16:43.6353Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        4637,
+        1221,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "172.68.38.0/24",
+      "culprit_asn": 33771,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:16:53.65191Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        37662,
+        33771,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:a3b0::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:16:58.421819Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:574::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:16:58.422291Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9680,
+        3462,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:574::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:16:58.422291Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9680,
+        3462,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:771::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:17:03.641084Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        11260,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:142::/48",
+      "culprit_asn": 137187,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:17:15.824478Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        45274,
+        45274,
+        17501,
+        137187,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:235::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:17:42.912706Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        6866,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:427::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:17:42.913249Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        49800,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:220::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:17:47.740305Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        11039,
+        6939,
+        7473,
+        38193,
+        9260,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "172.70.196.0/24",
+      "culprit_asn": 45543,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:18:03.883112Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        45543,
+        45543,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:95::/48",
+      "culprit_asn": 27814,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:18:06.686733Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        23520,
+        22724,
+        27814,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:754::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:18:27.943559Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        11039,
+        6939,
+        4637,
+        64049,
+        10075,
+        150748,
+        150748,
+        150748,
+        150748,
+        150748,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2a09:bac0:145::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:18:35.166263Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        44735,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:145::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:18:35.166263Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        44735,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:607::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:18:45.132533Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        12297,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:610::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:18:50.819631Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        38565,
+        136776,
+        55915,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "172.71.137.0/24",
+      "culprit_asn": 211181,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:19:10Z",
+      "confirmed": "2024-06-26T00:19:13Z",
+      "networks_seeing_it": 2,
+      "first_path": [
+        28634,
+        37468,
+        57344,
+        211181,
+        208293,
+        212330,
+        57324,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "172.69.76.0/24",
+      "culprit_asn": 137187,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:19:16Z",
+      "confirmed": "2024-06-26T00:20:13Z",
+      "networks_seeing_it": 2,
+      "first_path": [
+        28634,
+        37468,
+        133372,
+        45274,
+        17501,
+        137187,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:708::/48",
+      "culprit_asn": 15399,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:19:27.387831Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        23764,
+        15399,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:620::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:19:32.253727Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        17754,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:591::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:19:36.958019Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        57695,
+        6939,
+        9498,
+        45916,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "172.71.163.0/24",
+      "culprit_asn": 6424,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": false,
+      "first_seen": "2024-06-26T00:20:38Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        47787,
+        6424,
+        266445,
+        266445,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:648::/48",
+      "culprit_asn": 6424,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:22:44Z",
+      "ended": "2024-06-26T00:28:56Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        47787,
+        6424,
+        1031,
+        268696,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:617::/48",
+      "culprit_asn": 6939,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:34:18.804236Z",
+      "confirmed": "2024-06-26T00:34:18.903682Z",
+      "ended": "2024-06-26T00:39:12.118989Z",
+      "networks_seeing_it": 2,
+      "first_path": [
+        398465,
+        6939,
+        3356,
+        28201,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:648::/48",
+      "culprit_asn": 6424,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:36:02Z",
+      "ended": "2024-06-26T00:38:04Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        47787,
+        6424,
+        1031,
+        268696,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "172.71.230.0/24",
+      "culprit_asn": 4637,
+      "reason": "route leak: learned from a provider or peer, then passed to a peer",
+      "certain": true,
+      "first_seen": "2024-06-26T00:44:03.653871Z",
+      "confirmed": "2024-06-26T00:44:13.978482Z",
+      "ended": "2024-06-26T00:45:14.072261Z",
+      "networks_seeing_it": 4,
+      "first_path": [
+        41095,
+        4637,
+        9498,
+        38565,
+        136776,
+        55915,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:648::/48",
+      "culprit_asn": 6424,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:47:46Z",
+      "ended": "2024-06-26T00:50:57Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        47787,
+        6424,
+        1031,
+        268696,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "2400:cb00:424::/48",
+      "culprit_asn": 6424,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-26T00:59:57Z",
+      "networks_seeing_it": 1,
+      "first_path": [
+        47787,
+        6424,
+        6762,
+        4230,
+        28573,
+        13335
+      ]
+    }
+  ],
+  "malformed": 0,
+  "updates_read": 2399567
+}

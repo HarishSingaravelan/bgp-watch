@@ -1,0 +1,181 @@
+{
+  "announcements_checked": 3813,
+  "incidents": [
+    {
+      "kind": "leak",
+      "prefix": "1.1.1.0/24",
+      "culprit_asn": 262504,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-27T18:49:02Z",
+      "confirmed": "2024-06-27T18:49:06Z",
+      "ended": "2024-06-27T20:11:46Z",
+      "networks_seeing_it": 5,
+      "first_path": [
+        263237,
+        1031,
+        262504,
+        267613,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "1.0.0.0/24",
+      "culprit_asn": 262504,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": true,
+      "first_seen": "2024-06-27T18:49:02Z",
+      "confirmed": "2024-06-27T18:49:03Z",
+      "ended": "2024-06-27T20:11:46Z",
+      "networks_seeing_it": 6,
+      "first_path": [
+        263237,
+        1031,
+        262504,
+        267613,
+        13335
+      ]
+    },
+    {
+      "kind": "hijack",
+      "prefix": "1.1.1.1/32",
+      "culprit_asn": 267613,
+      "reason": "RPKI invalid: wrong origin, and a more specific prefix, which wins wherever it is accepted",
+      "certain": true,
+      "first_seen": "2024-06-27T18:52:57.130203Z",
+      "confirmed": "2024-06-27T18:53:08.996829Z",
+      "ended": "2024-06-27T20:33:41.002236Z",
+      "networks_seeing_it": 2,
+      "first_path": [
+        398465,
+        267613
+      ]
+    },
+    {
+      "kind": "hijack",
+      "prefix": "1.0.0.1/32",
+      "culprit_asn": 267613,
+      "reason": "RPKI invalid: wrong origin, and a more specific prefix, which wins wherever it is accepted",
+      "certain": true,
+      "first_seen": "2024-06-27T18:54:12.623608Z",
+      "confirmed": "2024-06-27T18:54:39.005059Z",
+      "ended": "2024-06-27T20:33:41.002236Z",
+      "networks_seeing_it": 2,
+      "first_path": [
+        398465,
+        267613
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "1.1.1.0/24",
+      "culprit_asn": 53072,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": false,
+      "first_seen": "2024-06-27T20:11:15Z",
+      "confirmed": "2024-06-27T20:11:22Z",
+      "ended": "2024-06-27T21:36:25Z",
+      "networks_seeing_it": 5,
+      "first_path": [
+        263237,
+        1031,
+        262504,
+        262504,
+        262504,
+        53072,
+        7738,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "1.0.0.0/24",
+      "culprit_asn": 53072,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": false,
+      "first_seen": "2024-06-27T20:11:26Z",
+      "confirmed": "2024-06-27T20:11:44Z",
+      "ended": "2024-06-27T21:36:25Z",
+      "networks_seeing_it": 5,
+      "first_path": [
+        52873,
+        1031,
+        262504,
+        262504,
+        262504,
+        53072,
+        7738,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "1.0.0.0/24",
+      "culprit_asn": 262504,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": false,
+      "first_seen": "2024-06-27T21:35:52Z",
+      "confirmed": "2024-06-27T21:35:52Z",
+      "ended": "2024-06-28T02:26:53Z",
+      "networks_seeing_it": 5,
+      "first_path": [
+        52873,
+        1031,
+        262504,
+        267613,
+        13335
+      ]
+    },
+    {
+      "kind": "leak",
+      "prefix": "1.1.1.0/24",
+      "culprit_asn": 262504,
+      "reason": "route leak: learned from a provider or peer, then passed to a provider",
+      "certain": false,
+      "first_seen": "2024-06-27T21:35:52Z",
+      "confirmed": "2024-06-27T21:35:55Z",
+      "ended": "2024-06-28T02:26:53Z",
+      "networks_seeing_it": 4,
+      "first_path": [
+        263237,
+        1031,
+        262504,
+        267613,
+        13335
+      ]
+    },
+    {
+      "kind": "hijack",
+      "prefix": "1.1.1.1/32",
+      "culprit_asn": 267613,
+      "reason": "RPKI invalid: wrong origin, and a more specific prefix, which wins wherever it is accepted",
+      "certain": true,
+      "first_seen": "2024-06-27T21:53:07.299373Z",
+      "confirmed": "2024-06-27T21:53:13.396979Z",
+      "ended": "2024-06-27T22:15:53.665476Z",
+      "networks_seeing_it": 2,
+      "first_path": [
+        398465,
+        267613
+      ]
+    },
+    {
+      "kind": "hijack",
+      "prefix": "1.0.0.1/32",
+      "culprit_asn": 267613,
+      "reason": "RPKI invalid: wrong origin, and a more specific prefix, which wins wherever it is accepted",
+      "certain": true,
+      "first_seen": "2024-06-27T21:55:22.437137Z",
+      "confirmed": "2024-06-27T21:55:43.413833Z",
+      "ended": "2024-06-27T22:17:09.61029Z",
+      "networks_seeing_it": 2,
+      "first_path": [
+        398465,
+        267613
+      ]
+    }
+  ],
+  "malformed": 0,
+  "updates_read": 25076876
+}
