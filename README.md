@@ -77,6 +77,8 @@ go run ./cmd/bgp-watch live -for 60s -json results/live.json
 - **It only detects.** It sends no pages and changes no routers.
 - **The ROAs are typed in** from today's RPKI data. They are not updated automatically, and may differ from those of June 2024.
 
+[bgp-lakehouse](https://github.com/HarishSingaravelan/bgp-lakehouse) takes the same data further: it checks every route, not only a watch list, against the real RPKI records of that day, on Databricks.
+
 Next steps: read ROAs from an RPKI validator, use [ASPA](https://datatracker.ietf.org/doc/draft-ietf-sidrops-aspa-verification/) records instead of guessed relationships, and test on more incidents.
 
 ## Data
